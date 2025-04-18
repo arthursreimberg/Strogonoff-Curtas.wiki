@@ -5,6 +5,6 @@ O aplicativo se propõe a mostrar críticas e análises descontraídas sobre cur
 
 #### Nele você poderá:
 
-* Fazer buscas por curtas-metragens através
-* Acessar as informações do curta
+* Fazer buscas por curtas-metragens através de um sistema de busca;
+* Acessar as informações do curta selecionado;
 * Buscar críticas externas.
